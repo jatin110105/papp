@@ -44,7 +44,7 @@ pipeline {
         stage('Verify Website') {
             steps {
                 sh 'sleep 5'
-                sh 'curl -s http://localhost:8080 | grep "Jatin Kumar"'
+                sh 'curl -s http://localhost:8082 | grep "Jatin Kumar"'
             }
         }
     }
