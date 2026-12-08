@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         DOCKERHUB_CREDENTIALS = credentials('dockerhub-creds')
-        IMAGE_NAME  = "yourdockerhubusername/jatin-nginx-app"
+        IMAGE_NAME  = "jatinkumar1101/jatin-nginx-app"
         IMAGE_TAG   = "${BUILD_NUMBER}"
         CONTAINER_NAME = "jatin-nginx-container"
     }
